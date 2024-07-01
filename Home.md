@@ -30,7 +30,7 @@ KT36/48SVPR-ffF10L sine-wave brushless controller, rated at 7A max 15A current (
 
 KT-LCD3 (65€) [Amazon.de](https://www.amazon.de/dp/B08DGQCPL2)
 
-<img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/42105f81-5992-4a14-9f83-24e424e89019" width="200" />
+<img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/b3865706-746a-4c7e-bae5-8822d9ce341f" width="200" />
 
 ## Motor cable
 
