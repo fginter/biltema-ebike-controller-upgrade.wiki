@@ -16,14 +16,31 @@ The built-in controller is hard-wired and both the screen as well as the motor c
 
 # List of components
 
-I bought everything on Amazon.de in early 2024 for a total of approx 150€
+I bought everything on Amazon.de in early 2024 for a total of approx 150€. When ordering the parts, it is important to select matching connectors. I went systematically with the round waterproof connectors. This also allowed me to re-use the pedal assist sensor (PAS) as is.
 
-* Controller: KT36/48SVPR-ffF10L sine-wave brushless controller (48€) [Amazon.de](https://www.amazon.de/dp/B0BFFNLM18)
-* Screen: KT-LCD3 (65€) [Amazon.de](https://www.amazon.de/dp/B08DGQCPL2)
-* Motor cable: 9-pin motor extension cable connecting the motor and the controller (11€) [Amazon.de](https://www.amazon.de/dp/B08DGQCPL2)
-* Screen cable: 1T5 cable connecting the controller and the screen (23€) [Amazon.de](https://www.amazon.de/dp/B0BMKGRQG2)
+## Controller
 
-It is important to select matching connectors. I went systematically with the round waterproof connectors.
+KT36/48SVPR-ffF10L sine-wave brushless controller (48€) [Amazon.de](https://www.amazon.de/dp/B0BFFNLM18)
+
+<img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/49e55e28-19a9-4708-b967-c117e36dc84e" width="200" />
+
+## Screen
+
+KT-LCD3 (65€) [Amazon.de](https://www.amazon.de/dp/B08DGQCPL2)
+
+<img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/42105f81-5992-4a14-9f83-24e424e89019" width="200" />
+
+## Motor cable
+
+9-pin motor extension cable connecting the motor and the controller (11€) [Amazon.de](https://www.amazon.de/dp/B08DGQCPL2)
+
+<img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/4ccc58c3-e6a3-46ad-adb2-938526b09118" width="200" />
+
+## Screen cable
+
+1T5 cable connecting the controller and the screen (23€) [Amazon.de](https://www.amazon.de/dp/B0BMKGRQG2)
+
+<img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/c5afca5b-06f7-4b20-bd18-0a6e0dda70b3" width="200" />
 
 # Installation
 
