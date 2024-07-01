@@ -6,7 +6,7 @@ This documents the upgrade of the controller on Biltema's Yosemite e-bike and mo
 
 ## Why?
 
-The OEM controller on this bike is unpleasant to drive as the pedal assist level is associated with a speed. The controller runs the motor on full power until the given speed is reached, and turns the motor off if you pedal and exceed this speed, giving no assist. This results in an on/off control mode that does not feel natural. This mode is called "speed control". 
+The OEM controller on this bike is unpleasant to drive as each pedal assist level is associated with a given speed. The controller runs the motor on full power until the associated speed is reached, and subsequently turns the motor off if you pedal and exceed this speed, giving no assist. This results in an on/off control mode that does not feel natural. This mode is called "speed control". 
 
 **I wanted to achieve a control whereby the pedal assist level is associated with motor output power.** This feels more natural to ride. In the KT controller documentation this mode is called "torque simulation" and online sometimes also "current control".
 
