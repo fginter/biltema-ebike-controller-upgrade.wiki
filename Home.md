@@ -22,7 +22,7 @@ I bought everything on Amazon.de in early 2024 for a total of approx 150€. Whe
 
 ## Controller
 
-KT36/48SVPR-ffF10L sine-wave brushless controller (48€) [Amazon.de](https://www.amazon.de/dp/B0BFFNLM18)
+KT36/48SVPR-ffF10L sine-wave brushless controller, rated at 7A max 15A current (48€) [Amazon.de](https://www.amazon.de/dp/B0BFFNLM18)
 
 <img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/49e55e28-19a9-4708-b967-c117e36dc84e" width="200" />
 
