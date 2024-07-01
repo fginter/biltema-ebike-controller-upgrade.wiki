@@ -6,8 +6,51 @@ This documents the upgrade of the controller on Biltema's Yosemite e-bike.
 
 ## Why?
 
-The OEM controller on this bike is unpleasant to drive as the pedal assist level is associated with a speed. The controller runs the motor on full power until the given speed is reached, and turns the motor off if you pedal and exceed this speed. This on/off control does not feel natural. I wanted to achieve a control whereby the pedal assist level is associated with motor output power. This feels more natural to drive.
+The OEM controller on this bike is unpleasant to drive as the pedal assist level is associated with a speed. The controller runs the motor on full power until the given speed is reached, and turns the motor off if you pedal and exceed this speed, giving no assist. This on/off control does not feel natural. I wanted to achieve a control whereby the pedal assist level is associated with motor output power. This feels more natural to drive.
 
 ## How?
 
-The built-in controller is hard-wired and both the screen as well as the motor controller needs to be replaced.
+The built-in controller is hard-wired and both the screen as well as the motor controller needs to be replaced. The built-in controller does not have a separate throttle signal either.
+
+# List of components
+
+I bought everything on Amazon.de in early 2024 for a total of approx 150€
+
+* Controller: KT36/48SVPR-ffF10L sine-wave brushless controller (48€) [Amazon.de](https://www.amazon.de/dp/B0BFFNLM18)
+* Screen: KT-LCD3 (65€) [Amazon.de](https://www.amazon.de/dp/B08DGQCPL2)
+* Motor cable: 9-pin motor extension cable connecting the motor and the controller (11€) [Amazon.de](https://www.amazon.de/dp/B08DGQCPL2)
+* Screen cable: 1T5 cable connecting the controller and the screen (23€) [Amazon.de](https://www.amazon.de/dp/B0BMKGRQG2)
+
+It is important to select matching connectors. I went systematically with the round waterproof connectors.
+
+# Installation
+
+The installation is remarkably easy, everything basically plugs in using standard connectors.
+
+## Battery
+
+No changes are needed to the battery itself.
+
+## Battery holder
+
+You need to open the battery holder, unscrew the old controller and connect the + and - wires of the new controller preferably using Abico plugs and a little heatshrink. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine even if it is unplugged.
+
+## Motor
+
+The motor has a standard 9-pin plug and you simply connect it to the controller using the extension cable.
+
+## Screen
+
+The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors for the screen, but also for two brake sensors (unused by me), front light (I might use it later), and external throttle (unused by me). Wish I found a cable without these extra connectors.
+
+## Pedal assist
+
+The pedal assist sensor has a standard connector and plugs directly into the controller.
+
+## Controller
+
+I installed the controller on the vertical tube of the bike frame. Here in Finland it surely benefits from some weather cover, so I designed and 3D printed one. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
+
+
+
+
