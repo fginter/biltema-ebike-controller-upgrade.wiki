@@ -121,7 +121,7 @@ _Reverse 6 standard_ seemed to work
 
 # Conclusions
 
-The **riding experience on the bike improved dramatically** and is much better than it was with the original setup. There is a visible extension of battery life since the bike is usually ridden on a low assist level. As I post this the bike has ridden 1000+ km with the new setup and there were zero problems with it, everything works as advertised. The controller is well protected by the 3d printed box, and we shall see how the screen fares in the harsh Finnish winter, since the bike is used daily, all year round in any weather.
+The **riding experience on the bike improved dramatically** and is much better than it was with the original setup. There is a **notable extension of battery life** since the bike is usually ridden on a low assist level and own pedalling now counts. As I post this, the bike has ridden 1000+ km with the new setup and there were zero problems with it, everything works as advertised. The controller is well protected by the 3D printed box, and we shall see how the screen fares in the harsh Finnish winter, since the bike is used daily, all year round in any weather.
 
 # Acknowledgements
 
