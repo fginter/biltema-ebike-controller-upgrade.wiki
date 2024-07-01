@@ -54,7 +54,7 @@ No changes are needed to the battery itself.
 
 ## Battery holder
 
-You need to open the battery holder, unscrew and remove the old controller, and connect the + and - wires of the new controller to the battery port on the holder. I used plug-style crimp connectors matching the ones already on the bike and a little heatshrink for extra insulation. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine even if it is unplugged.
+You need to open the bottom part of the battery holder which houses the motor controller. Unscrew and remove the old controller, and connect the + and - wires of the new controller to the wires that come from the battery port. I used plug-style crimp connectors matching the ones already on the bike and a heatshrink for extra insulation. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine without it (both with the original and the new controller).
 
 You can find these plug-style crimp connectors in any hardware store. I do not remember the size, sorry.
 
