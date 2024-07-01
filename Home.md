@@ -99,6 +99,10 @@ I ended up with 89 using the method described in [this video](https://www.youtub
 
 6 ... with the default value of 1 the reported bike speed was way too high
 
+### P3
+
+1
+
 ### P4
 
 1 ... I don't have a throttle, but just in case, I set it to only work when pedalling
@@ -109,11 +113,23 @@ I ended up with 89 using the method described in [this video](https://www.youtub
 
 ### C1
 
-_Reverse 6 standard_ seemed to work
+07
+
+### C3
+
+8
+
+### C4
+
+0
 
 ### C5
 
-?
+03
+
+### C15
+
+6
 
 ### 
 
