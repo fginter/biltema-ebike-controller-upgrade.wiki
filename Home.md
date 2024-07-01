@@ -12,11 +12,11 @@ The OEM controller on this bike is unpleasant to drive as the pedal assist level
 
 ## How?
 
-The built-in controller is hard-wired and both the screen as well as the motor controller needs to be replaced. The built-in controller does not have a separate throttle signal either where something like [the Cycle Analyst](https://ebikes.ca/shop/electric-bicycle-parts/cycle-analysts.html) would plug in.
+The built-in controller is hard-wired and **both the screen as well as the motor controller need to be replaced**. The built-in controller does not have a separate throttle signal either where something like [the Cycle Analyst](https://ebikes.ca/shop/electric-bicycle-parts/cycle-analysts.html) would plug in.
 
 # List of components
 
-I bought everything on Amazon.de in early 2024 for a total of approx 150€. When ordering the parts, it is important to select matching connectors. I went systematically with the round waterproof connectors. This also allowed me to re-use the pedal assist sensor (PAS) as is.
+I bought everything on Amazon.de in early 2024 for a total of approx 150€. When ordering the parts, it is important to select matching connector types. I went systematically with the round waterproof connectors. This also allowed me to re-use the pedal assist sensor (PAS) as is. On the downside, I was unable to re-use the space in the battery holder freed by the old controller where I could have plugged everything together using the smaller non-waterproof connectors.
 
 ## Controller
 
