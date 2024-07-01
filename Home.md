@@ -70,6 +70,9 @@ The screen is connected to the controller using the 1T5 cable. That cable is a h
 
 The pedal assist sensor that came with the bike has a standard connector and plugs directly into the controller.
 
+![resizecom_20240701_201121](https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/a3ee7729-ca94-4ac9-b67b-27e80e4edb9a)
+
+
 ## Controller
 
 I installed the controller on the vertical tube of the bike frame. Here in Finland it needs some extra weather cover, so I designed and 3D printed box to fit the frame where the drink holder would screw in. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and the editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
