@@ -37,6 +37,8 @@ No changes are needed to the battery itself.
 
 You need to open the battery holder, unscrew and remove the old controller, and connect the + and - wires of the new controller to the battery port on the holder. I used Abico plugs matching the ones already on the bike and a little heatshrink for extra insulation. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine even if it is unplugged.
 
+![image](https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/019515a0-9399-4ae2-a2d8-1b7a150aa245)
+
 ## Motor
 
 The motor has a standard 9-pin plug and you simply connect it to the controller using the extension cable.
