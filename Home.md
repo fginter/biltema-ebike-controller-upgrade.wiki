@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="IdWTHxkD_q3Nss0pEF3UMLJKfvnTSWfGYy-js_qDcvg" />
+
 # Biltema / Yosemite e-bike controller upgrade
 
 ## What?
