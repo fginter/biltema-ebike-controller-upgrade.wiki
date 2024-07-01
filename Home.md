@@ -1,5 +1,7 @@
 # Biltema / Yosemite e-bike controller upgrade
 
+![resizecom_20240701_200944](https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/afb60711-9320-4522-bdd4-a1f57b818737)
+
 ## What?
 
 This documents the upgrade of the controller on Biltema's Yosemite e-bike and most likely applies to many similar cheap bikes. It took me some effort to figure everything out, so maybe this will be helpful to someone.
@@ -66,6 +68,8 @@ The motor has a standard 9-pin plug and you simply connect it to the controller 
 
 The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors not only for the screen, but also for two brake sensors (unused by me), a front light (I might use it later), and an external throttle (unused by me). Wish I found a cable without all these extra connectors. They need to be waterproofed, so I 3d-printed small plugs and installed them with a heatshrink. You can use any method you like to waterproof the dangling connectors, or find a cable without them.
 
+![resizecom_20240701_201103](https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/79bf65f3-b5e3-447e-a67c-00e7fb9948da)
+
 ## Pedal assist
 
 The pedal assist sensor that came with the bike has a standard connector and plugs directly into the controller.
@@ -77,13 +81,15 @@ The pedal assist sensor that came with the bike has a standard connector and plu
 
 I installed the controller on the vertical tube of the bike frame. Here in Finland it needs some extra weather cover, so I designed and 3D printed box to fit the frame where the drink holder would screw in. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and the editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
 
+![resizecom_20240701_201013](https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/24327d1f-65a6-4e4d-aa92-d0fd87fef61e)
+
 # Controller settings
 
 Most settings can be left on their default values, but I had to change these:
 
 # Conclusions
 
-The riding experience on the bike improved dramatically and is much better than it was with the original setup. As I post this the bike has ridden 1000+ km with the new setup and there were zero problems with it, everything works as advertised. The controller is well protected, and we shall see how the screen fares in the harsh Finnish winter, since the bike is used daily, all year round in any weather.
+The **riding experience on the bike improved dramatically** and is much better than it was with the original setup. There is a visible extension of battery life since the bike is usually ridden on a low assist level. As I post this the bike has ridden 1000+ km with the new setup and there were zero problems with it, everything works as advertised. The controller is well protected by the 3d printed box, and we shall see how the screen fares in the harsh Finnish winter, since the bike is used daily, all year round in any weather.
 
 # Acknowledgements
 
