@@ -85,55 +85,35 @@ I installed the controller on the vertical tube of the bike frame. Here in Finla
 
 # Controller settings
 
-The controller is programmable following the instructions in the [manual of the display](https://efat.fi/wp-content/uploads/2019/09/kt-lcd3-na%CC%88ytto%CC%88-ka%CC%88ytto%CC%88ohjeet-english.pdf). Even though both the controller and the motor can exceed the 250W continuous rating temporarily, the owner of the bike did not want me to push the power output and is happy with a max output of about 250W. This means that, at least in theory, the bike can be ridden at full assist without break.
+The controller is programmable following the instructions in the [manual of the display](https://download.elecycles.com/manual/Display-Manual/LCD3-display.pdf). Even though both the controller and the motor can exceed the 250W continuous rating temporarily, the owner of the bike did not want me to push the power output and is happy with a max output of about 250W. This means that, at least in theory, the bike can be ridden at full assist without break.
 
 ### Wheel size
 
 700C for this bike, yours might vary
 
-### P1
+### P1 (poles times gear ratio)
 
 I ended up with 89 using the method described in [this video](https://www.youtube.com/watch?v=cbb4MHUd2_4). I do not think that one needs to get this number absolutely right.
 
-### P2
+### P2 (number of magnets on speed sensor)
 
 6 ... with the default value of 1 the reported bike speed was way too high
 
-### P3
+### P5 (power monitoring)
 
-1
+15 ... I am not 100% sure what exactly this setting does but found the default 15 to work fine
 
-### P4
+### C1 (PAS sensor)
 
-1 ... I don't have a throttle, but just in case, I set it to only work when pedalling
+07 ... seems to work fine
 
-### P5
+### C3 (assist level)
 
-15 ... I am not sure what exactly this setting does but found 15 to work fine
+08 ... on startup, select the last level used
 
-### C1
+### C5 (maximum current)
 
-07
-
-### C3
-
-8
-
-### C4
-
-0
-
-### C5
-
-03
-
-### C15
-
-6
-
-### 
-
-
+03 ... sets the maximum current to 50% of the controller's max rating, which limits to 7.5A, this is very conservative, safe setting which means the motor hardly exceeds its 250W rating
 
 # Conclusions
 
