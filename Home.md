@@ -66,7 +66,7 @@ The motor has a standard 9-pin plug and you simply connect it to the controller 
 
 ## Screen
 
-The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors not only for the screen, but also for two brake sensors (unused by me), a front light (I might use it later), and an external throttle (unused by me). Wish I found a cable without all these extra connectors. They need to be waterproofed, so I 3d-printed small plugs and installed them with a heatshrink. You can use any method you like to waterproof the dangling connectors, or find a cable without them.
+The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors not only for the screen, but also for two brake sensors (unused by me), a front light (I might use it later), and an external throttle (unused by me). Wish I found a cable without all these extra connectors. They need to be waterproofed, so I 3D-printed small plugs and installed them with a heatshrink. You can use any method you like to waterproof the dangling connectors, or find a cable without them.
 
 ![resizecom_20240701_201103](https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/79bf65f3-b5e3-447e-a67c-00e7fb9948da)
 
@@ -79,7 +79,7 @@ The pedal assist sensor that came with the bike has a standard connector and plu
 
 ## Controller
 
-I installed the controller on the vertical tube of the bike frame. Here in Finland it needs some extra weather cover, so I designed and 3D printed box to fit the frame where the drink holder would screw in. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and the editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
+I installed the controller on the vertical tube of the bike frame. Here in Finland it needs some extra weather cover, so I designed and 3D printed a box for the controller that fits on the bike frame where the drink holder would normally attach. The box is held with a tape and acts as a "hat" keeping water away. You can find the printable file [on Thingiverse](https://www.thingiverse.com/thing:6681453) and the editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
 
 ![resizecom_20240701_201013](https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/24327d1f-65a6-4e4d-aa92-d0fd87fef61e)
 
