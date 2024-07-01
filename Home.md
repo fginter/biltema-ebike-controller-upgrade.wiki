@@ -2,15 +2,17 @@
 
 ## What?
 
-This documents the upgrade of the controller on Biltema's Yosemite e-bike. 
+This documents the upgrade of the controller on Biltema's Yosemite e-bike and most likely applies to many similar cheap bikes. It took me some effort to figure everything out, so maybe this will be helpful to someone.
 
 ## Why?
 
-The OEM controller on this bike is unpleasant to drive as the pedal assist level is associated with a speed. The controller runs the motor on full power until the given speed is reached, and turns the motor off if you pedal and exceed this speed, giving no assist. This on/off control does not feel natural. I wanted to achieve a control whereby the pedal assist level is associated with motor output power. This feels more natural to drive.
+The OEM controller on this bike is unpleasant to drive as the pedal assist level is associated with a speed. The controller runs the motor on full power until the given speed is reached, and turns the motor off if you pedal and exceed this speed, giving no assist. This results in an on/off control mode that does not feel natural. This mode is called "speed control". 
+
+**I wanted to achieve a control whereby the pedal assist level is associated with motor output power.** This feels more natural to ride. In the KT controller documentation this mode is called "torque simulation" and online sometimes also "current control".
 
 ## How?
 
-The built-in controller is hard-wired and both the screen as well as the motor controller needs to be replaced. The built-in controller does not have a separate throttle signal either.
+The built-in controller is hard-wired and both the screen as well as the motor controller needs to be replaced. The built-in controller does not have a separate throttle signal either where something like [the Cycle Analyst](https://ebikes.ca/shop/electric-bicycle-parts/cycle-analysts.html) would plug in.
 
 # List of components
 
@@ -55,7 +57,9 @@ I installed the controller on the vertical tube of the bike frame. Here in Finla
 
 Most settings can be left on their default values, but I had to change these:
 
+# Acknowledgements
 
+I found most of the needed information on a myriad of discussion forum threads and also got some advice from the helpful people at [Akku Tehdas](https://akkutehdas.com/). Thanks!
 
 
 
