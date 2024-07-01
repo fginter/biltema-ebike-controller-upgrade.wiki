@@ -85,7 +85,39 @@ I installed the controller on the vertical tube of the bike frame. Here in Finla
 
 # Controller settings
 
-Most settings can be left on their default values, but I had to change these:
+The controller is programmable following the instructions in the [manual of the display](https://efat.fi/wp-content/uploads/2019/09/kt-lcd3-na%CC%88ytto%CC%88-ka%CC%88ytto%CC%88ohjeet-english.pdf). Most settings can be left on their default values, but I had to change these:
+
+### Wheel size
+
+700C for this bike, yours might vary
+
+### P1
+
+I ended up with 89 using the method described in [this video](https://www.youtube.com/watch?v=cbb4MHUd2_4). I do not think that one needs to get this number absolutely right.
+
+### P2
+
+6 ... with the default value of 1 the reported bike speed was way too high
+
+### P4
+
+1 ... I don't have a throttle, but just in case, I set it to only work when pedalling
+
+### P5
+
+15 ... I am not sure what exactly this setting does but found 15 to work fine
+
+### C1
+
+_Reverse 6 standard_ seemed to work
+
+### C5
+
+?
+
+### 
+
+
 
 # Conclusions
 
