@@ -52,7 +52,9 @@ No changes are needed to the battery itself.
 
 ## Battery holder
 
-You need to open the battery holder, unscrew and remove the old controller, and connect the + and - wires of the new controller to the battery port on the holder. I used Abico plugs matching the ones already on the bike and a little heatshrink for extra insulation. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine even if it is unplugged.
+You need to open the battery holder, unscrew and remove the old controller, and connect the + and - wires of the new controller to the battery port on the holder. I used plug-style crimp connectors matching the ones already on the bike and a little heatshrink for extra insulation. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine even if it is unplugged.
+
+You can find these plug-style crimp connectors in any hardware store. I do not remember the size, sorry.
 
 <img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/019515a0-9399-4ae2-a2d8-1b7a150aa245" width="100" />
 
@@ -62,23 +64,27 @@ The motor has a standard 9-pin plug and you simply connect it to the controller 
 
 ## Screen
 
-The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors not only for the screen, but also for two brake sensors (unused by me), front light (I might use it later), and external throttle (unused by me). Wish I found a cable without these extra connectors.
+The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors not only for the screen, but also for two brake sensors (unused by me), a front light (I might use it later), and an external throttle (unused by me). Wish I found a cable without all these extra connectors. They need to be waterproofed, so I 3d-printed small plugs and installed them with a heatshrink. You can use any method you like to waterproof the dangling connectors, or find a cable without them.
 
 ## Pedal assist
 
-The pedal assist sensor has a standard connector and plugs directly into the controller.
+The pedal assist sensor that came with the bike has a standard connector and plugs directly into the controller.
 
 ## Controller
 
-I installed the controller on the vertical tube of the bike frame. Here in Finland it surely benefits from some extra weather cover, so I designed and 3D printed box to fit the frame where the drink holder would screw in. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and the editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
+I installed the controller on the vertical tube of the bike frame. Here in Finland it needs some extra weather cover, so I designed and 3D printed box to fit the frame where the drink holder would screw in. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and the editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
 
 # Controller settings
 
 Most settings can be left on their default values, but I had to change these:
 
+# Conclusions
+
+The riding experience on the bike improved dramatically and is much better than it was with the original setup. As I post this the bike has ridden 1000+ km with the new setup and there were zero problems with it, everything works as advertised. The controller is well protected, and we shall see how the screen fares in the harsh Finnish winter, since the bike is used daily, all year round in any weather.
+
 # Acknowledgements
 
-I found most of the needed information on a myriad of discussion forum threads and also got some advice from the helpful people at [Akku Tehdas](https://akkutehdas.com/). Thanks!
+I found most of the needed information on a myriad of random discussion forum threads and also got some advice from the helpful people at [Akku Tehdas](https://akkutehdas.com/). Thanks!
 
 
 
