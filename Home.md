@@ -51,7 +51,7 @@ The pedal assist sensor has a standard connector and plugs directly into the con
 
 I installed the controller on the vertical tube of the bike frame. Here in Finland it surely benefits from some weather cover, so I designed and 3D printed one. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
 
-# KT Controller settings
+# Controller settings
 
 Most settings can be left on their default values, but I had to change these:
 
