@@ -25,7 +25,7 @@ It is important to select matching connectors. I went systematically with the ro
 
 # Installation
 
-The installation is remarkably easy, everything basically plugs in using standard connectors.
+The installation is remarkably easy, everything basically plugs in using standard connectors. The main challenge is fitting all the stuff on the bike.
 
 ## Battery
 
@@ -33,7 +33,7 @@ No changes are needed to the battery itself.
 
 ## Battery holder
 
-You need to open the battery holder, unscrew the old controller and connect the + and - wires of the new controller preferably using Abico plugs and a little heatshrink. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine even if it is unplugged.
+You need to open the battery holder, unscrew and remove the old controller, and connect the + and - wires of the new controller to the battery port on the holder. I used Abico plugs matching the ones already on the bike and a little heatshrink for extra insulation. In addition to the + and - wires, there was a 4-wire connector between the battery port and the old controller. I have no idea of its function and everything works fine even if it is unplugged.
 
 ## Motor
 
@@ -41,7 +41,7 @@ The motor has a standard 9-pin plug and you simply connect it to the controller 
 
 ## Screen
 
-The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors for the screen, but also for two brake sensors (unused by me), front light (I might use it later), and external throttle (unused by me). Wish I found a cable without these extra connectors.
+The screen is connected to the controller using the 1T5 cable. That cable is a handful because it has connectors not only for the screen, but also for two brake sensors (unused by me), front light (I might use it later), and external throttle (unused by me). Wish I found a cable without these extra connectors.
 
 ## Pedal assist
 
@@ -49,7 +49,7 @@ The pedal assist sensor has a standard connector and plugs directly into the con
 
 ## Controller
 
-I installed the controller on the vertical tube of the bike frame. Here in Finland it surely benefits from some weather cover, so I designed and 3D printed one. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
+I installed the controller on the vertical tube of the bike frame. Here in Finland it surely benefits from some extra weather cover, so I designed and 3D printed box to fit the frame where the drink holder would screw in. You can find it [on Thingiverse](https://www.thingiverse.com/thing:6681453) and the editable design [in Onshape](https://cad.onshape.com/documents/3f2e240e6cb52b7559e091b3/w/b1c563ab11301a75b1d4e97c/e/4e15da0300c88d59c77f9947?renderMode=0&uiState=6682cd542f30850273bd1385)
 
 # Controller settings
 
