@@ -22,7 +22,7 @@ I bought everything on Amazon.de in early 2024 for a total of approx 150€. Whe
 
 ## Controller
 
-KT36/48SVPR-ffF10L sine-wave brushless controller, rated at 7A max 15A current (48€) [Amazon.de](https://www.amazon.de/dp/B0BFFNLM18)
+KT36/48SVPR-ffF10L sine-wave brushless controller, rated at 7A max 15A current (48€) [Amazon.de](https://www.amazon.de/dp/B0BFFNLM18) The bike's motor is rated at 250W and the battery is a 36V one, so 7A is sufficient at full power.
 
 <img src="https://github.com/fginter/biltema-ebike-controller-upgrade/assets/644401/49e55e28-19a9-4708-b967-c117e36dc84e" width="200" />
 
@@ -85,7 +85,7 @@ I installed the controller on the vertical tube of the bike frame. Here in Finla
 
 # Controller settings
 
-The controller is programmable following the instructions in the [manual of the display](https://efat.fi/wp-content/uploads/2019/09/kt-lcd3-na%CC%88ytto%CC%88-ka%CC%88ytto%CC%88ohjeet-english.pdf). Most settings can be left on their default values, but I had to change these:
+The controller is programmable following the instructions in the [manual of the display](https://efat.fi/wp-content/uploads/2019/09/kt-lcd3-na%CC%88ytto%CC%88-ka%CC%88ytto%CC%88ohjeet-english.pdf). Even though both the controller and the motor can exceed the 250W continuous rating temporarily, the owner of the bike did not want me to push the power output and is happy with a max output of about 250W. This means that, at least in theory, the bike can be ridden at full assist without break.
 
 ### Wheel size
 
